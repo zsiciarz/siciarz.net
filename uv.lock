@@ -332,16 +332,16 @@ wheels = [
 
 [[package]]
 name = "django-rosetta"
-version = "0.10.2"
+version = "0.10.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django" },
     { name = "polib" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ff/d0/7c5de2e1479f9a97af8d86a6173ea635ec819b3848f5c4ea852b3f22b173/django_rosetta-0.10.2.tar.gz", hash = "sha256:7e02427fe43b578dc12e02d6ce2cb4d045cc751a91b6e7f2c5ef4f706e1fb3d0", size = 262724, upload-time = "2025-04-03T13:05:36.432Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e5/97/294c5752e80643c7146cb86907f6a4fcb8dd16a3d11b1a2d869964853fa2/django_rosetta-0.10.3.tar.gz", hash = "sha256:a443708c251eebeb8e5dbd206cdf66531559fb76c0fe27e136985f7c893a9a60", size = 259113, upload-time = "2025-12-07T18:04:19.03Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0f/0b/0a0088fa3721c0bddbd52177b072b0e8065be9ced68f9b579c55bd01d706/django_rosetta-0.10.2-py3-none-any.whl", hash = "sha256:44bd2b9ff2b88322d1a1f0cae62d8dfd4996b465f4a22a31f016cfd64d022352", size = 122592, upload-time = "2025-04-03T13:05:34.914Z" },
+    { url = "https://files.pythonhosted.org/packages/97/26/6abd2d4c65f97e45d8aac3b3a017d24ff81a707172999f6b77291caf4e62/django_rosetta-0.10.3-py3-none-any.whl", hash = "sha256:9f367fa51b221a1fba1bbb87f58c0a4455feac2f71303a5ff8a7e0536c13e116", size = 122632, upload-time = "2025-12-07T18:04:16.968Z" },
 ]
 
 [[package]]
