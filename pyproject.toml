@@ -26,7 +26,7 @@ dependencies = [
     "pygments>=2.18,<3",
     "requests>=2.34,<3",
     "sentry-sdk>=2.66,<3",
-    "sorl-thumbnail>=12.11,<13",
+    "sorl-thumbnail>=13,<14",
     "unicode-slugify>=0.1.5,<0.2",
 ]
 
