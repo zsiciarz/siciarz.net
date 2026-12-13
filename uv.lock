@@ -493,14 +493,28 @@ wheels = [
 
 [[package]]
 name = "newrelic"
-version = "10.16.0"
+version = "14.4.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d4/71/07c41fd5e8c94e95216b000d00c3cf735f769cb406c0f33c6ff83b7b7418/newrelic-10.16.0.tar.gz", hash = "sha256:d20eb934380a88d787f93e037d2ccfd5a7c80e657db5bb2e645216eaafe32e26", size = 1267210, upload-time = "2025-08-14T22:23:47.619Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/97/b6/acb44aad1d93c809e4739e50edd4a5adc8311d106f4c176a72c55d9d81f6/newrelic-14.4.0.tar.gz", hash = "sha256:e3bb361bd938350974d4efb872d6a911dee7180cf076171b9a75397040dbcca3", size = 1784683, upload-time = "2026-12-04T01:15:04.6Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/76/6d/47389d4a9390af2834f552d3bb7ed9b7c9ded30054409621e941ddbe1083/newrelic-10.16.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:053e73518cf0b2af412490723d3fa8338dab6ed48b748c0b7a0288160d1c33e2", size = 858759, upload-time = "2025-08-14T22:23:24.957Z" },
-    { url = "https://files.pythonhosted.org/packages/b4/3e/9e44b713450c89d9d9b0a2626059014ad6e6699992fd687aec4cacb54b35/newrelic-10.16.0-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:8263ae16eb4745def12bace2e3e38e013e76d4e765333a77342b270702e3eaa9", size = 858435, upload-time = "2025-08-14T22:23:26.536Z" },
-    { url = "https://files.pythonhosted.org/packages/61/a6/660dfd715011e2fef4d8e5f91c8c040f4ac125bc3bdc644ae0e514cbe87c/newrelic-10.16.0-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:6e83e1341a72ac92118d1af40c2c3ba56069c589acceb1e89d236beab8d7891a", size = 856574, upload-time = "2025-08-14T22:23:28.041Z" },
-    { url = "https://files.pythonhosted.org/packages/59/9a/25935a1b999cef132a1597ca3686c028f5472e58d26bfe33876e8af38f4f/newrelic-10.16.0-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:71950c5e1f26bf1ed563d3641da97f6bb209f80697675888ee12808d8ac69452", size = 856448, upload-time = "2025-08-14T22:23:29.483Z" },
+    { url = "https://files.pythonhosted.org/packages/88/03/198b7bad79e8b1238632e221876a1a184d306f7cfb352ae3887d118adee3/newrelic-14.4.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:ecf76c103f8270fbea01b0247cd9fd7a63a5588169094bc3ced61a8daf73d917", size = 1073179, upload-time = "2026-12-04T01:14:34.243Z" },
+    { url = "https://files.pythonhosted.org/packages/6b/62/bb25dc57abd8b90c02f32e58e76aee4df4ed0c95c2bcb1db570b8fd27b32/newrelic-14.4.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:7739148a690b709efaa76829f2f2f7655139826f9be4dd1c2ed577ffe9cc48e4", size = 1075156, upload-time = "2026-12-04T01:14:36.12Z" },
+    { url = "https://files.pythonhosted.org/packages/e1/45/f16ae33f7374a5206e8ad64d36fdb12ed6eb146adea45c2ccfc1f7771466/newrelic-14.4.0-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:f58448de23eff720296246efba4d1906119b738961f2a2fb1ce701248db64ada", size = 1071415, upload-time = "2026-12-04T01:14:37.663Z" },
+    { url = "https://files.pythonhosted.org/packages/30/df/a3eb0f796b2b59212a090f51b943a5104d7657e63c578e90e9fea4fa1bf2/newrelic-14.4.0-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:9dd8b1214563d871a3b2c995cd529e6d69a7b0332330e6e3d9782bf0307fdbf0", size = 1062083, upload-time = "2026-12-04T01:14:39.123Z" },
+    { url = "https://files.pythonhosted.org/packages/28/6f/6959692ce880f4dc4cabac57cfee015e824a673253ee65c8638b894dbd2c/newrelic-14.4.0-cp313-cp313-win_amd64.whl", hash = "sha256:0bb7b9a16d7a6a788661047a628a6af9d30bb47bae6cf68264c512ff1b7c81c4", size = 930820, upload-time = "2026-12-04T01:14:40.538Z" },
+    { url = "https://files.pythonhosted.org/packages/05/31/d3d06646af396b25e039727659f7f3633944fd15905125e2e21c5ef71fa0/newrelic-14.4.0-cp313-cp313-win_arm64.whl", hash = "sha256:81f4e5353b0c8577ccfc4b58a236ce4527ed5005768c782a796cb62bf1c07ecc", size = 928540, upload-time = "2026-12-04T01:14:42.034Z" },
+    { url = "https://files.pythonhosted.org/packages/ae/95/047499a823a899ab28ab661dd0fbc57d34e3802a94d887dccf202a43fe59/newrelic-14.4.0-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:a0839ed14183f96fa573a16cdb2a4478cd55b90e7208c9eb9b47976285c71a5e", size = 1075947, upload-time = "2026-12-04T01:14:43.747Z" },
+    { url = "https://files.pythonhosted.org/packages/58/0e/d776880356c0fbb017ca4b44d4b5c85b068a92bb3cdbd3c71252ab0b335d/newrelic-14.4.0-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:5de8156b08c1d6e16205b03da388be44bfff5722051d00c47bff9939e0fc8428", size = 1077666, upload-time = "2026-12-04T01:14:45.328Z" },
+    { url = "https://files.pythonhosted.org/packages/18/4c/dc7cc8a287d489d3c9928a42dcb5f392e28c39acc6755c44ecb34aa4d91a/newrelic-14.4.0-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:c7bdc522e3cd3c68b6536781db1776a4817f052a69f2a8090c7bce4627ae1f20", size = 1074623, upload-time = "2026-12-04T01:14:46.884Z" },
+    { url = "https://files.pythonhosted.org/packages/75/76/f1208a2b1751a542f46d488b78e513472251e0c77cf9ce13ff50cb2a6baa/newrelic-14.4.0-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:7c35c8a4a7b1f83fb9aff85e0e5b99e9e5fcb2bc2583d7d8b40b81138808801b", size = 1063814, upload-time = "2026-12-04T01:14:48.651Z" },
+    { url = "https://files.pythonhosted.org/packages/38/9b/57a3febce4c8eb202b26aafee0ac3791c83f06e4dbbc5ef7f985cb34aaea/newrelic-14.4.0-cp314-cp314-win_amd64.whl", hash = "sha256:86290f9eb3c9087979239ba4a584f03901f17f25f0615aa0c66fd839796f8c48", size = 929741, upload-time = "2026-12-04T01:14:50.569Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/0f/5ee4c550644e9e0c6fd4cd9c20c6756e69fc50de3b8b29a2a23246e5bdae/newrelic-14.4.0-cp314-cp314-win_arm64.whl", hash = "sha256:f6aa6c2d89031010e1cfe7a1402cccc41f31977f81c38d8733891387dfcb9399", size = 927695, upload-time = "2026-12-04T01:14:52.313Z" },
+    { url = "https://files.pythonhosted.org/packages/0d/a9/6b1490403ca8d0a5722d70a98ebc65616e3dad23100b639b6bba32530311/newrelic-14.4.0-cp314-cp314t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:5a57b75dd2b001e8e6e3aa8360b96aa8899a28220487b67f98c7538510f08e85", size = 1116391, upload-time = "2026-12-04T01:14:53.874Z" },
+    { url = "https://files.pythonhosted.org/packages/b4/5f/aa0b04e24e8d06b50b1c78e10fdddca7c8e0b38e5058b22416d11e312f24/newrelic-14.4.0-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:f6de1c364f9dfa0898e8a988f10694f18741e1ffbb8f6115c9a2c6262e651814", size = 1129513, upload-time = "2026-12-04T01:14:55.366Z" },
+    { url = "https://files.pythonhosted.org/packages/69/a9/65109939befeda99fb65a54743d95d29382cc1d9585b544484db86cf3a54/newrelic-14.4.0-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:06ad1f1405175ab4b8e6e0d1ce580448891645034775fcae3067e03490d2b223", size = 1123302, upload-time = "2026-12-04T01:14:57.117Z" },
+    { url = "https://files.pythonhosted.org/packages/75/d1/8d6052c0b690a229bf1cbdc6ae137ed9862841c0d591d48188d87f9d7ba3/newrelic-14.4.0-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:57b610f8cdfdd6714dd262d654facc2d3187a1b6e6f625eaa6612b6492c83e80", size = 1111156, upload-time = "2026-12-04T01:14:58.608Z" },
+    { url = "https://files.pythonhosted.org/packages/69/d9/65f6fa32e9c2d5bc54b6dd311c2e476ef07dd7f849981b9cb3cb115c725f/newrelic-14.4.0-cp314-cp314t-win_amd64.whl", hash = "sha256:35c48fd4d81d15421c517f95efb3059b51aad876fadf34bd9d54d671f8fee22e", size = 933434, upload-time = "2026-12-04T01:15:00.237Z" },
+    { url = "https://files.pythonhosted.org/packages/fa/e3/1fb738678ea24ee9b100a3d6d85036d02a5c756850ddf06a12058e254eac/newrelic-14.4.0-cp314-cp314t-win_arm64.whl", hash = "sha256:162a029371f3e86e1a88cea08f1ae78d94ed2584651d1d6c80b06e8520e47835", size = 930264, upload-time = "2026-12-04T01:15:01.638Z" },
 ]
 
 [[package]]
@@ -922,7 +936,7 @@ requires-dist = [
     { name = "gunicorn", specifier = ">=27.0,<28" },
     { name = "ipython", specifier = ">=9.19,<10" },
     { name = "markdown", specifier = ">=3.11,<4" },
-    { name = "newrelic", specifier = ">=10.16.0,<11" },
+    { name = "newrelic", specifier = ">=14.4.0,<15" },
     { name = "pillow", specifier = ">=12,<13" },
     { name = "psycopg", extras = ["binary"], specifier = ">=3.3,<4" },
     { name = "pygments", specifier = ">=2.21,<3" },
