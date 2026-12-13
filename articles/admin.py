@@ -6,7 +6,6 @@ Administration for articles.
 
 from django.contrib import admin
 from django.shortcuts import redirect
-
 from reversion.admin import VersionAdmin
 from reversion.models import Revision
 
@@ -47,7 +46,7 @@ class ArticleAdmin(VersionAdmin):
         "is_static",
     )
     date_hierarchy = "created"
-    prepopulated_fields = {"slug": ("title",)}
+    prepopulated_fields = {"slug": ("title",)}  # noqa: RUF012
 
     def save_model(self, request, obj, form, change):
         """

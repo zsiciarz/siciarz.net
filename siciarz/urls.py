@@ -1,12 +1,13 @@
 # Copyright (c) Zbigniew Siciarz 2009-2021.
 
-from articles.sitemaps import ArticleSitemap
 from debug_toolbar.toolbar import debug_toolbar_urls
 from django.contrib import admin
 from django.contrib.sitemaps.views import sitemap
 from django.urls import include, re_path
 from django.views.generic import TemplateView
 from pgallery.sitemaps import GallerySitemap, PhotoSitemap
+
+from articles.sitemaps import ArticleSitemap
 
 admin.autodiscover()
 

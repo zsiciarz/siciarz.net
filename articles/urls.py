@@ -5,15 +5,14 @@ from django.views.generic.base import RedirectView
 
 from .feeds import ArticleFeed
 from .views import (
-    ArticleListView,
-    ArticleDashboardView,
-    TaggedArticleListView,
-    ArticleMonthArchiveView,
-    ArticleDetailsView,
     ArticleCreateView,
+    ArticleDashboardView,
+    ArticleDetailsView,
+    ArticleListView,
+    ArticleMonthArchiveView,
     ArticleUpdateView,
+    TaggedArticleListView,
 )
-
 
 app_name = "articles"
 

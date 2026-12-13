@@ -127,7 +127,7 @@ SENTRY_DSN = ""
 CRISPY_TEMPLATE_PACK = "bootstrap3"
 
 try:
-    from .local_settings import *  # noqa
+    from .local_settings import *
 except ImportError:
     pass
 

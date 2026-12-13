@@ -1,7 +1,8 @@
 # Copyright (c) Zbigniew Siciarz 2009-2021.
 
-from articles.models import Article
 from django import template
+
+from articles.models import Article
 
 register = template.Library()
 

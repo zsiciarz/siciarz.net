@@ -71,7 +71,7 @@ class Article(StatusModel, TimeStampedModel):
 
     class Meta:
         verbose_name_plural = _("Articles")
-        ordering = ["-created"]
+        ordering = ["-created"]  # noqa: RUF012
 
     def __str__(self):
         return self.title
