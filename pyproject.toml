@@ -34,7 +34,7 @@ dependencies = [
 dev = [
     "coverage>=7.18,<8",
     "factory-boy>=3.3,<4",
-    "pre-commit>=4.6.0",
+    "pre-commit>=4.7.0",
     "ruff>=0.15",
 ]
 
