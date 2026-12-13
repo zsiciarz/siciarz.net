@@ -1,10 +1,13 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.13"
 
 [options]
 exclude-newer = "0001-01-01T00:00:00Z" # This has no effect and is included for backwards compatibility when using relative exclude-newer values.
 exclude-newer-span = "P1W"
+
+[options.exclude-newer-package]
+django-pgallery = { timestamp = "0001-01-01T00:00:00Z", span = "PT0S" }
 
 [[package]]
 name = "asgiref"
@@ -279,7 +282,7 @@ wheels = [
 
 [[package]]
 name = "django-pgallery"
-version = "0.12"
+version = "0.13"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django" },
@@ -289,9 +292,9 @@ dependencies = [
     { name = "pillow" },
     { name = "psycopg" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/25/a6/ce8b20105698c2c2a1589694b6946b4e1d5ad746012dac930e586070d452/django_pgallery-0.12.tar.gz", hash = "sha256:bd238bb80d72d75505ce03ae12b5820915b509c8dff99f8d2c8bdeae4cd77a13", size = 1202395, upload-time = "2025-10-16T17:53:44.186Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0f/ee/6a6982c1a447ea0239428dbbb8fa152310070c73333d551eeefa14620486/django_pgallery-0.13.tar.gz", hash = "sha256:e4074001dd96ce82f50861ed68e4bbc9f8dc864bf4cd18ca0d3620f3136a1e02", size = 11767, upload-time = "2026-12-13T13:26:46.884Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0b/fc/8b484f8956e67c62572019675c17e97f0829656962e4cede232f59b81bcf/django_pgallery-0.12-py3-none-any.whl", hash = "sha256:809ff7ae41ad8071692f3a27507a4dde3c552d07b255244974115784805868f9", size = 1914610, upload-time = "2025-10-16T17:53:41.591Z" },
+    { url = "https://files.pythonhosted.org/packages/44/21/d6b645b3398d6801253941198e2f869974c5eaa072e4d2438c57b383de97/django_pgallery-0.13-py3-none-any.whl", hash = "sha256:e943c63ce22641c9bb98319c364163adfe7cd03c76e9fcf7f5448410074c71eb", size = 22053, upload-time = "2026-12-13T13:26:45.657Z" },
 ]
 
 [[package]]
@@ -882,7 +885,7 @@ requires-dist = [
     { name = "django-extensions", specifier = ">=4.1,<5" },
     { name = "django-markitup", specifier = ">=4.1,<5" },
     { name = "django-model-utils", specifier = ">=5.0,<6" },
-    { name = "django-pgallery", specifier = ">=0.12,<1" },
+    { name = "django-pgallery", specifier = ">=0.13,<1" },
     { name = "django-reversion", specifier = ">=6.3,<7" },
     { name = "django-rosetta", specifier = ">=0.10,<0.11" },
     { name = "gunicorn", specifier = ">=26.0,<27" },
