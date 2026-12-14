@@ -1,4 +1,5 @@
 import os
+import sys
 
 import sentry_sdk
 from django.utils.translation import gettext_lazy as _
@@ -103,6 +104,18 @@ STATIC_ROOT = os.path.join(BASE_DIR, "siciarz/static")
 STATIC_URL = "/static/"
 
 STATICFILES_DIRS = (os.path.join(BASE_DIR, "siciarz/assets"),)
+
+# collectstatic writes content-hashed copies (style.<hash>.css) and {% static %}
+# links to them, so browsers never keep an outdated file after a deploy.
+STORAGES = {
+    "default": {"BACKEND": "django.core.files.storage.FileSystemStorage"},
+    "staticfiles": {"BACKEND": "siciarz.storage.HashedStaticFilesStorage"},
+}
+if sys.argv[1:2] == ["test"]:
+    # Tests run with DEBUG off and without collectstatic, so there's no manifest.
+    STORAGES["staticfiles"] = {
+        "BACKEND": "django.contrib.staticfiles.storage.StaticFilesStorage"
+    }
 
 STATICFILES_FINDERS = (
     "django.contrib.staticfiles.finders.FileSystemFinder",
