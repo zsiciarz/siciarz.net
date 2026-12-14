@@ -16,10 +16,10 @@
 {% block header-addon %}{% trans "photography" %}{% endblock %}
 
 {% block base-content %}
-    <div class="col-lg-9 main-content big-photo">
+    <div class="main-content big-photo">
         <article>
         <a title="{{ photo.title }}" data-title="{{ photo.get_next_photo.title }} | {% trans "Photography" %} | siciarz.net" href="{{ photo.get_next_photo.get_absolute_url }}">
-                <img class="img-responsive" src="{{ photo.image.url }}" alt="{{ photo.title }}" />
+                <img src="{{ photo.image.url }}" alt="{{ photo.title }}" />
             </a>
             {% if user.is_staff %}
             <section class="exif">
@@ -40,7 +40,7 @@
             {% endif %}
         </article>
     </div>
-    <div class="col-lg-3 sidebar photo">
+    <div class="sidebar photo">
         <section class="photo-information">
             <h2><a href="{{ photo.gallery.get_absolute_url }}">{{ photo.gallery.title }}</a></h2>
             {{ photo.title }}

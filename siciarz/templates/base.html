@@ -1,8 +1,7 @@
 {% load i18n %}{% load static %}<!doctype html>
-<html class="no-js" lang="pl">
+<html lang="pl">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
   <title>{% block title %}{% endblock %}siciarz.net</title>
   <meta name="description" content="{% block meta-description %}{% trans "Zbigniew Siciarz - Python and Django programmer, webdeveloper, open standards enthusiast. I make the internetz." %}{% endblock %}">
   <meta name="author" content="Zbigniew Siciarz">
@@ -18,43 +17,34 @@
     <link rel="shortcut icon" href="{% static 'images/favicon.ico' %}" />
 </head>
 
-<body class="nojs">
+<body>
     <div id="wrap">
         <header>
             <div class="container">
-            <nav class="navbar navbar-default" role="navigation">
-                <div class="navbar-collapse">
-                    <ul class="nav navbar-nav">
-                        <li><a href="{% url 'articles:article_list' %}">{% trans "Blog" %}</a></li>
-                        <li><a href="{% url 'pgallery:gallery_list' %}">{% trans "Photography" %}</a></li>
-                        <li><a href="{% url 'articles:article_details' slug='about-me' %}">{% trans "About me" %}</a></li>
-                    </ul>
-                    <ul class="nav navbar-nav navbar-right">
-                        <li class="social">
-                            <a href="https://www.facebook.com/zbigniew.siciarz"><i class="fa fa-facebook"></i></a>
-                            <a href="https://twitter.com/zsiciarz"><i class="fa fa-twitter"></i></a>
-                            <a href="https://github.com/zsiciarz"><i class="fa fa-github"></i></a>
-                        </li>
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="{% url 'articles:article_list' %}">{% trans "Blog" %}</a></li>
+                    <li><a href="{% url 'pgallery:gallery_list' %}">{% trans "Photography" %}</a></li>
+                    <li><a href="{% url 'articles:article_details' slug='about-me' %}">{% trans "About me" %}</a></li>
                 </ul>
-                </div>
+                <p class="social">
+                    {% include "social_links.html" %}
+                </p>
             </nav>
             </div>
             <h1><a href="{% url 'articles:article_list' %}">Zbigniew Siciarz<span>{% block header-addon %}{% trans "blog" %}{% endblock %}</span></a></h1>
         </header>
         <div class="container">
-            <div class="row" id="base-content">
+            <div id="base-content">
             {% block base-content %}
             {% endblock %}
             </div>
         </div>
-        <div id="push"></div>
     </div>
     <footer>
         <p class="copyright">Copyright <strong>Zbigniew Siciarz</strong> 2009-2026.</p>
         <p class="social">
-            <a href="https://www.facebook.com/zbigniew.siciarz"><i class="fa fa-facebook"></i></a>
-            <a href="https://twitter.com/zsiciarz"><i class="fa fa-twitter"></i></a>
-            <a href="https://github.com/zsiciarz"><i class="fa fa-github"></i></a>
+            {% include "social_links.html" %}
         </p>
     </footer>
     {% block extra-script %}{% endblock %}
