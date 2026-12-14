@@ -545,6 +545,7 @@ select {
   display: block;
 }
 .main-content article .fullsize-images {
+  display: flow-root;
   list-style: none;
 }
 .main-content article .fullsize-images li {
@@ -638,6 +639,17 @@ body > footer .social a:hover {
   }
 }
 @media (max-width: 767px) {
+  /* Full-bleed columns on phones, like Bootstrap's .row / .col padding. */
+  #base-content {
+    margin: 0 -15px;
+  }
+  .sidebar {
+    padding: 0 15px;
+  }
+  .site-nav ul,
+  .site-nav .social {
+    margin: 7.5px 0;
+  }
   .sidebar section h2 {
     margin: 20px 0;
     padding: 10px;
