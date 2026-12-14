@@ -9333,6 +9333,11 @@ body {
   padding: 5px 0;
   margin-right: 6px;
 }
+@media (max-width: 767px) {
+  #wrap > header .navbar-nav > li {
+    display: inline-block;
+  }
+}
 #wrap > header h1 {
   margin: 0 0 20px 0;
   padding: 40px 20px;
