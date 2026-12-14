@@ -25,6 +25,13 @@
           shell:
             cmd: '{{ uv_path }} sync --locked --no-dev'
             chdir: '{{ project_path }}'
+        # webpack output (incl. a copy of EpicEditor) from before 2022; it is
+        # gitignored, so git pull never removed it, and collectstatic's
+        # hashing fails on broken url() references in EpicEditor's CSS
+        - name: remove obsolete JS build output
+          file:
+            path: '{{ project_path }}/siciarz/assets/build'
+            state: absent
         # collectstatic must come first: it writes the hashed-static manifest,
         # and every other command (migrate included) loads the URLconf, whose
         # admin/markitup widgets look up static files in that manifest
