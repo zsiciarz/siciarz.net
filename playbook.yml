@@ -25,13 +25,16 @@
           shell:
             cmd: '{{ uv_path }} sync --locked --no-dev'
             chdir: '{{ project_path }}'
-        - name: migrate database
-          shell:
-            cmd: '{{ uv_path }} run manage.py migrate'
-            chdir: '{{ project_path }}'
+        # collectstatic must come first: it writes the hashed-static manifest,
+        # and every other command (migrate included) loads the URLconf, whose
+        # admin/markitup widgets look up static files in that manifest
         - name: collect static files
           shell:
             cmd: '{{ uv_path }} run manage.py collectstatic --noinput'
+            chdir: '{{ project_path }}'
+        - name: migrate database
+          shell:
+            cmd: '{{ uv_path }} run manage.py migrate'
             chdir: '{{ project_path }}'
         - name: restart app
           shell:
