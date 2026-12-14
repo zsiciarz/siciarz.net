@@ -9,10 +9,10 @@
 {% block header-addon %}{% trans "blog" %}{% endblock %}
 
 {% block base-content %}
-    <div class="col-lg-6 main-content">
+    <div class="main-content">
         {% block content %}{% endblock %}
     </div>
-    <div class="col-lg-3 sidebar articles">
+    <div class="sidebar articles">
         {% if user.is_staff %}
         <section class="well">
             <h2>{% trans "Administration" %}</h2>
@@ -24,7 +24,7 @@
             {% include "articles/top_articles.html" %}
         {% endblock %}
     </div>
-    <div class="col-lg-3 sidebar archive">
+    <div class="sidebar archive">
         {% block sidebar-archive %}
             <section class="archive">
                 <h2>{% trans "Archive" %}</h2>
